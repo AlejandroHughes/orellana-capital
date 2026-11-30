@@ -1,18 +1,7 @@
 'use client'
 
 import Image from 'next/image';
-import { trackEvent } from '../Utility/AnalyticsHelpers';
-import { scrollToSection } from '../Utility/ScrollHelpers';
 import { useLanguage } from '../i18n/LanguageContext';
-
-const handleBuyersCTAClick = () => {
-  trackEvent('button_click', {
-    button_name: 'Buyers CTA',
-    section: 'Buyers'
-  });
-
-  scrollToSection('contact');
-};
 
 // One icon per process step: search, valuation chart, negotiation, closing
 const stepIcons = [
@@ -39,27 +28,6 @@ const Buyers = () => {
           <p className="text-dark-blue font-light leading-[29px] text-base font-body fade-up-init md:text-justify">
             {t.buyers.text}
           </p>
-
-          <ul className="flex flex-wrap gap-2 mt-8 fade-up-init">
-            {t.buyers.audiences.map((audience) => (
-              <li
-                key={audience}
-                className="text-sm text-dark-blue font-body border border-blue/25 rounded-full px-4 py-1.5 hover:bg-blue hover:text-white hover:border-blue duration-300"
-              >
-                {audience}
-              </li>
-            ))}
-          </ul>
-
-          <button
-            onClick={handleBuyersCTAClick}
-            className="group mt-10 inline-flex items-center gap-3 text-base px-7 py-3.5 bg-dark-blue hover:bg-blue text-white duration-300 rounded-lg font-semibold font-body shadow-lg shadow-dark-blue/25 hover:shadow-xl hover:-translate-y-0.5"
-          >
-            {t.buyers.cta}
-            <svg xmlns="http://www.w3.org/2000/svg" className="h-4 w-4 shrink-0 transition-transform duration-300 group-hover:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2.5">
-              <path strokeLinecap="round" strokeLinejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
-            </svg>
-          </button>
         </div>
 
         <div className="md:w-1/2 fade-in-init">
