@@ -9,15 +9,14 @@ import { scrollToSection } from '../Utility/ScrollHelpers';
 import { useLanguage } from '../i18n/LanguageContext';
 import LanguageSwitcher from '../i18n/LanguageSwitcher';
 
-const sectionIds = ['about-us', 'services', 'buyers', 'why-company'] as const;
+const sectionIds = ['about-us', 'services', 'why-company'] as const;
 
 const Navbar = () => {
   const { t, homePath } = useLanguage();
   const links = [
     { id: sectionIds[0], label: t.nav.aboutUs },
     { id: sectionIds[1], label: t.nav.services },
-    { id: sectionIds[2], label: t.nav.buyers },
-    { id: sectionIds[3], label: t.nav.whyCompany }
+    { id: sectionIds[2], label: t.nav.whyCompany }
   ];
   const [isClicked, setIsClicked] = React.useState(false);
   const [isScrolled, setIsScrolled] = React.useState(false);
@@ -118,13 +117,13 @@ const Navbar = () => {
 
           {/* Web Menu */}
 
-          <div className="hidden xl:flex xl:flex-row items-center space-x-10">
+          <div className="hidden md:flex md:flex-row items-center space-x-10">
             <div className="ml-10 flex items-baseline space-x-8 text-base">
               {links.map((link) => (
                 <button
                   key={link.id}
                   onClick={() => handleLinkClick(link.id)}
-                  className={`relative whitespace-nowrap py-2 duration-300 after:absolute after:bottom-0 after:left-0 after:h-[2px] after:bg-white after:transition-all after:duration-300 hover:text-white hover:after:w-full ${
+                  className={`relative py-2 duration-300 after:absolute after:bottom-0 after:left-0 after:h-[2px] after:bg-white after:transition-all after:duration-300 hover:text-white hover:after:w-full ${
                     activeSection === link.id ? 'text-white after:w-full' : 'text-white/75 after:w-0'
                   }`}
                 >
@@ -146,7 +145,7 @@ const Navbar = () => {
 
 
           {/* Mobile Menu */}
-          <div className="xl:hidden flex items-center gap-5">
+          <div className="md:hidden flex items-center gap-5">
             <LanguageSwitcher />
             <div className="relative">
               <button

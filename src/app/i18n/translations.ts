@@ -8,7 +8,6 @@ export const translations = {
     nav: {
       aboutUs: 'Sobre Nosotros',
       services: 'Servicios',
-      buyers: 'Compra de empresas',
       whyCompany: 'Por qué Orellana Capital',
       contact: 'Contacto',
       toggleNavigation: 'Abrir menú',
@@ -108,7 +107,6 @@ export const translations = {
     nav: {
       aboutUs: 'About Us',
       services: 'Services',
-      buyers: 'Buying a Company',
       whyCompany: 'Why Orellana Capital',
       contact: 'Contact',
       toggleNavigation: 'Toggle navigation',
