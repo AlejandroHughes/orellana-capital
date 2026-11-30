@@ -58,6 +58,11 @@ export const translations = {
         },
       ],
     },
+    buyers: {
+      title: 'Compra de empresas en Uruguay',
+      text: 'Acompañamos a fondos de private equity, search funds, inversores de alto patrimonio y empresas compradoras que buscan adquirir una compañía en Uruguay. Nos encargamos de identificar oportunidades, valuar la empresa, negociar los términos y llevar la operación hasta el cierre.',
+      steps: ['Identificación de oportunidades', 'Valuación de la empresa', 'Negociación de términos', 'Cierre de la operación'],
+    },
     brands: {
       title: 'Algunos de nuestros Clientes',
     },
@@ -151,6 +156,11 @@ export const translations = {
           services: ['Introductions to Private Equity funds or strategic investors.', 'Valuation, financial modeling, structuring and deal closing.', 'Negotiation with all parties involved.'],
         },
       ],
+    },
+    buyers: {
+      title: 'Buying companies in Uruguay',
+      text: 'We support private equity funds, search funds, high-net-worth investors and corporate buyers looking to acquire a company in Uruguay. We manage the process from sourcing targets and valuation through negotiation and deal closing.',
+      steps: ['Sourcing targets', 'Valuation', 'Negotiation', 'Deal closing'],
     },
     brands: {
       title: 'Some of our Clients',

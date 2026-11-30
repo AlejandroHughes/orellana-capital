@@ -5,6 +5,7 @@ import Navbar from "./Navbar";
 import Hero from "./Hero";
 import AboutUs from "./AboutUs";
 import Services from "./Services";
+import Buyers from "./Buyers";
 import BannerCTA from "./Banner-CTA";
 import Brands from "./Brands";
 import WhyCompany from "./WhyCompany";
@@ -67,6 +68,7 @@ export default function HomePage({ language }: { language: Language }) {
       </div>
       <AboutUs />
       <Services />
+      <Buyers />
       <Brands />
       <BannerCTA />
       <WhyCompany />
