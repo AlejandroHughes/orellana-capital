@@ -158,7 +158,7 @@ export const translations = {
       ],
     },
     buyers: {
-      title: 'Buying companies in Uruguay',
+      title: 'Buying a Company in Uruguay',
       text: 'We support private equity funds, search funds, high-net-worth investors and corporate buyers looking to acquire a company in Uruguay. We manage the process from sourcing targets and valuation through negotiation and deal closing.',
       steps: ['Sourcing targets', 'Valuation', 'Negotiation', 'Deal closing'],
     },
