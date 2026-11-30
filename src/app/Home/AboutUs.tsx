@@ -55,7 +55,7 @@ const AboutUs = () => {
               {t.aboutUs.specialty}
             </p>
             <a
-              href="https://www.linkedin.com/in/alejandro-hughes-9b501a48/"
+              href="https://www.linkedin.com/in/alejandro-hughes-stefani-9b501a48/"
               target="_blank"
               rel="noopener noreferrer me"
               className="inline-block text-white/75 text-sm font-light font-body mt-2 underline underline-offset-4 hover:text-white duration-300"
