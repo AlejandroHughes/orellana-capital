@@ -93,7 +93,7 @@ export const buildJsonLd = (lang: Language) => ({
       affiliation: { '@type': 'CollegeOrUniversity', name: 'Universidad de Montevideo' },
       knowsAbout: COPY[lang].directorKnowsAbout,
       image: `${SITE_URL}/images/alejandro-hughes-stefani.jpg`,
-      sameAs: ['https://www.linkedin.com/in/alejandro-hughes-9b501a48/'],
+      sameAs: ['https://www.linkedin.com/in/alejandro-hughes-stefani-9b501a48/'],
     },
   ],
 });
