@@ -60,8 +60,12 @@ export const translations = {
     },
     buyers: {
       title: 'Compra de empresas en Uruguay',
-      text: 'Acompañamos a fondos de private equity, search funds, inversores de alto patrimonio y empresas compradoras que buscan adquirir una compañía en Uruguay. Nos encargamos de identificar oportunidades, valuar la empresa, negociar los términos y llevar la operación hasta el cierre.',
+      text: 'Acompañamos a fondos de private equity, search funds, inversores de alto patrimonio y empresas estratégicas que buscan adquirir una compañía en Uruguay. Nos encargamos de identificar oportunidades, valuar la empresa, negociar los términos y llevar la operación hasta el cierre.',
+      eyebrow: 'Para compradores',
+      audiences: ['Fondos de private equity', 'Search funds', 'Inversores de alto patrimonio (HNWI)', 'Empresas estratégicas'],
+      processLabel: 'Nuestro proceso',
       steps: ['Identificación de oportunidades', 'Valuación de la empresa', 'Negociación de términos', 'Cierre de la operación'],
+      cta: 'Hablemos de tu próxima adquisición',
     },
     brands: {
       title: 'Algunos de nuestros Clientes',
@@ -159,8 +163,12 @@ export const translations = {
     },
     buyers: {
       title: 'Buying a Company in Uruguay',
-      text: 'We support private equity funds, search funds, high-net-worth investors and corporate buyers looking to acquire a company in Uruguay. We manage the process from sourcing targets and valuation through negotiation and deal closing.',
+      text: 'We support private equity funds, search funds, high-net-worth investors and strategic buyers looking to acquire a company in Uruguay. We manage the process from sourcing targets and valuation through negotiation and deal closing.',
+      eyebrow: 'For buyers',
+      audiences: ['Private equity funds', 'Search funds', 'High-net-worth investors (HNWIs)', 'Strategic buyers'],
+      processLabel: 'Our process',
       steps: ['Sourcing targets', 'Valuation', 'Negotiation', 'Deal closing'],
+      cta: 'Let’s talk about your next acquisition',
     },
     brands: {
       title: 'Some of our Clients',
